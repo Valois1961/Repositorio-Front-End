@@ -1,0 +1,66 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Centralizar conteúdo em todos os blocos */
+header,
+nav,
+main,
+footer {
+  display: flex;
+  justify-content: center; /* horizontal */
+  align-items: center;     /* vertical */
+  text-align: center;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: orange;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  height: 80px; /* altura fixa pra controlar a nav */
+}
+
+.container {
+  display: flex;
+  flex: 1;
+  margin-left: 200px; /* espaço da nav */
+}
+
+nav {
+  background-color: blue;
+  color: white;
+  width: 200px;
+  padding: 20px;
+
+  position: fixed;
+  top: 80px; /* Para começar abaixo do header */
+  left: 0;
+  height: calc(100vh - 80px); /* vai até o fim da tela sobrescreve o footer*/
+  z-index: 10;
+}
+
+/* Conteúdo */
+main {
+  background-color: lightgray;
+  flex: 1;
+  padding: 20px;
+}
+
+/* Footer */
+footer {
+  background-color: green;
+  color: white;
+  text-align: center;
+  padding: 20px;
+
+  margin-left: 200px; /* mesma largura da nav */
+}
